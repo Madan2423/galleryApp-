@@ -1,0 +1,11 @@
+.list {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    margin-left: 15px;
+}
+
+.img1{
+    height: 250px;
+    width: 250px;
+}

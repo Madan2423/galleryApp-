@@ -1,0 +1,90 @@
+@media (min-width: 768px) {
+.outter {
+    background-color: white;
+    height: 300vh;
+    display: flex;
+    justify-content: center;
+}
+
+.inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.inputSection {
+    height: 30px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+    padding: 10px;
+    width: 200px;
+}
+
+.input{
+    border: none;
+    outline: none;
+    height: 50px;
+    width: 200px;
+}
+
+.img {
+    height: 18px;
+    width: 18px;
+}
+
+.unorder {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+}
+
+@media (min-width: 0px)  and (max-width: 768px){
+    .inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+    .outter{
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .inputSection {
+    height: 30px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+    padding: 10px;
+    width: 200px;
+}
+
+.input{
+    border: none;
+    outline: none;
+    height: 50px;
+    width: 200px;
+}
+
+.img {
+    height: 18px;
+    width: 18px;
+}
+
+.unorder {
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+}
+}
